@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>G17 — The University Ambassador Consortium</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="logo-section">
+          <img src="https://tse2.mm.bing.net/th/id/OIP.xLARDq2E6JLh2IkIHWKzrwHaHa?cb=ucfimg2&ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3" alt="G17 Logo" class="logo" />
+          <span class="org-name">G17</span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-pattern" aria-hidden="true"></div>
+      <div class="hero-content">
+        <h1 class="hero-title">G17</h1>
+        <h2 class="hero-subtitle">The University Ambassador Consortium</h2>
+        <p class="tagline">"Inspiring Action. Building Capacity. Creating Global Change."</p>
+        <a href="#upload-form" class="cta-button">Submit Your Project</a>
+      </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- About Section -->
+      <section class="about-section">
+        <div class="container">
+          <h2>Welcome to G17</h2>
+          <p class="about-text">
+            G17 is a global network of university ambassadors working together to create lasting impact.
+            This platform invites country Chairpersons to showcase their transformative projects and 
+            connect with a worldwide community committed to social change and innovation.
+          </p>
+        </div>
+      </section>
+
+      <!-- Features Section -->
+      <section class="features-section">
+        <div class="container">
+          <div class="features-grid">
+            <div class="feature-card">
+              <div class="feature-icon"><i class="fas fa-globe"></i></div>
+              <h3>Global Reach</h3>
+              <p>Operating in 20 different countries around the world to amplify impact and share knowledge.</p>
+            </div>
+            <div class="feature-card">
+              <div class="feature-icon"><i class="fas fa-lightbulb"></i></div>
+              <h3>Innovation Hub</h3>
+              <p>Inviting creative and helpful projects from all the universities to drive solutions for global challenges.</p>
+            </div>
+            <div class="feature-card">
+              <div class="feature-icon"><i class="fas fa-handshake"></i></div>
+              <h3>Community Support</h3>
+              <p>Initiating and observing important timelines by hosting seminars, networking events, and collaborative sessions.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Upload Form Section -->
+      <section class="upload-section" id="upload-form">
+        <div class="container">
+          <h2>Submit Your Project</h2>
+          <p class="section-subtitle">Share your initiative with the G17 community</p>
+          
+          <form id="projectForm" class="project-form">
+            <div class="form-group">
+              <label for="country">Country / Chairperson <span class="required">*</span></label>
+              <input id="country" name="country" type="text" required placeholder="Enter your country or name" />
+            </div>
+
+            <div class="form-group">
+              <label for="university">University <span class="required">*</span></label>
+              <input id="university" name="university" type="text" required placeholder="Enter your university name" />
+            </div>
+
+            <div class="form-group">
+              <label for="participants">Number of Participants <span class="required">*</span></label>
+              <input id="participants" name="participants" type="number" required placeholder="Enter number of participants" min="1" />
+            </div>
+
+            <div class="form-group">
+              <label for="title">Project Title <span class="required">*</span></label>
+              <input id="title" name="title" type="text" required placeholder="Give your project a compelling title" />
+            </div>
+
+            <div class="form-group">
+              <label for="description">Project Description <span class="required">*</span></label>
+              <textarea id="description" name="description" rows="5" placeholder="Describe your project, its goals, and expected impact (2-4 sentences)" required></textarea>
+            </div>
+
+            <div class="form-group">
+              <label for="files">Upload Project Files</label>
+              <div class="file-input-wrapper">
+                <input id="files" name="files" type="file" multiple accept=".pdf,.doc,.docx,.zip,.ppt,.pptx,.jpg,.png,.jpeg" />
+                <label for="files" class="file-label">
+                  <i class="fas fa-cloud-upload-alt"></i>
+                  <span>Click to upload or drag and drop</span>
+                  <small>Supported: PDF, Word, PowerPoint, ZIP, Images</small>
+                </label>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn-primary">Submit Project</button>
+            </div>
+          </form>
+
+          <div id="status" class="status-message" aria-live="polite"></div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <p>&copy; 2025 G17 — The University Ambassador Consortium. All rights reserved.</p>
+          <p><small>This platform is dedicated to empowering global change-makers and university ambassadors.</small></p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
